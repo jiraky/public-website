@@ -4,6 +4,8 @@
   'use strict';
   var BIB = 'papers/bibliography.bib';
   var JOURNAL = 'Notiziario Ordine degli Ingegneri';
+  var PERSON_ID = 'https://www.zagomattia.it/#person';
+  var PUBLICATIONS_PAGE_ID = 'https://www.zagomattia.it/publications.html#webpage';
   var MONTHS = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
   var NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 
@@ -54,6 +56,14 @@
 
   // Split "A and B" outside braces, then shorten first names to initials
   function authors(s) {
+    return splitAuthorNames(s).map(function (p) {
+      var at = p.indexOf(', ');
+      if (at > -1) return plain(p.slice(at + 2)).split(' ').map(initial).join(' ') + ' ' + plain(p.slice(0, at));
+      var w = plain(p).split(' ');
+      return w.length > 1 ? initial(w[0]) + ' ' + w.slice(1).join(' ') : w[0];
+    }).join(', ');
+  }
+  function splitAuthorNames(s) {
     var parts = [], depth = 0, last = 0;
     s = s || '';
     for (var i = 0; i < s.length; i++) {
@@ -62,13 +72,61 @@
       else if (depth === 0 && s.substr(i, 5) === ' and ') { parts.push(s.slice(last, i)); last = i + 5; i += 4; }
     }
     parts.push(s.slice(last));
-    function initial(n) { return n[0] + '.'; }
-    return parts.map(function (p) {
-      var at = p.indexOf(', ');
-      if (at > -1) return plain(p.slice(at + 2)).split(' ').map(initial).join(' ') + ' ' + plain(p.slice(0, at));
-      var w = plain(p).split(' ');
-      return w.length > 1 ? initial(w[0]) + ' ' + w.slice(1).join(' ') : w[0];
-    }).join(', ');
+    return parts.map(function (p) { return clean(p).trim(); }).filter(Boolean);
+  }
+  function initial(n) { return n[0] + '.'; }
+  function schemaAuthorName(name) {
+    var author = plain(name).trim();
+    var comma = author.indexOf(',');
+    if (comma > -1) author = author.slice(comma + 1).trim() + ' ' + author.slice(0, comma).trim();
+    return author.replace(/\s+/g, ' ');
+  }
+  function isMattiaZago(name) {
+    return schemaAuthorName(name).toLowerCase().replace(/[.]/g, '').replace(/\s+/g, ' ').trim() === 'mattia zago';
+  }
+  function schemaAuthors(e) {
+    return splitAuthorNames(e.author).map(function (name) {
+      return isMattiaZago(name) ? { '@id': PERSON_ID } : schemaAuthorName(name);
+    });
+  }
+  function schemaType(e) {
+    switch (category(e)) {
+      case 'professional': return 'Article';
+      case 'thesis': return 'Thesis';
+      case 'talk': return 'PresentationDigitalDocument';
+      default: return 'ScholarlyArticle';
+    }
+  }
+  function publicationSchema(e) {
+    var article = {
+      '@type': schemaType(e),
+      '@id': 'https://www.zagomattia.it/publications.html#publication-' + encodeURIComponent(e.key),
+      headline: plain(e.title),
+      author: schemaAuthors(e),
+      mainEntityOfPage: { '@id': PUBLICATIONS_PAGE_ID }
+    };
+    if (e.year) article.datePublished = String(e.year);
+    if (e.doi) {
+      article.identifier = e.doi;
+      article.sameAs = 'https://doi.org/' + e.doi;
+    } else if (e.url) article.sameAs = e.url;
+    if (e.journal) article.isPartOf = { '@type': 'Periodical', name: plain(e.journal) };
+    else if (e.booktitle) article.isPartOf = { '@type': 'CreativeWork', name: plain(e.booktitle) };
+    if (e.abstract) article.abstract = plain(e.abstract);
+    return article;
+  }
+  function addPublicationSchema(all) {
+    var publications = all.filter(function (e) {
+      return ['academic', 'professional', 'thesis', 'talk'].indexOf(category(e)) > -1 &&
+        splitAuthorNames(e.author).some(isMattiaZago);
+    });
+    var script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': publications.map(publicationSchema)
+    });
+    document.head.appendChild(script);
   }
 
   function month(e) {
@@ -122,6 +180,7 @@
 
   function render(all) {
     all.sort(function (a, b) { return (b.year - a.year) || (month(b) - month(a)); });
+    if (document.querySelector('[data-publications="all"]')) addPublicationSchema(all);
     function only() { var c = [].slice.call(arguments); return all.filter(function (e) { return c.indexOf(category(e)) > -1; }); }
     var lists = {
       latest: function () { return only('academic', 'professional', 'thesis', 'talk').slice(0, 5).map(block).join(''); },

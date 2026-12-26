@@ -42,21 +42,79 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Mattia Zago",
-  "jobTitle": "Cybersecurity Engineer",
-  "url": "https://www.zagomattia.it/",
-  "image": "https://www.zagomattia.it/assets/img/mattiazago.jpg",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Oniverse"
-  },
-  "sameAs": [
-    "https://www.facebook.com/mattia.zago",
-    "https://www.linkedin.com/in/mattiazago/",
-    "https://orcid.org/0000-0001-5267-2392",
-    "https://scholar.google.it/citations?user=duHy5tYAAAAJ",
-    "https://www.researchgate.net/profile/Mattia_Zago"
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.zagomattia.it/#webpage",
+      "url": "https://www.zagomattia.it/",
+      "mainEntity": {
+        "@id": "https://www.zagomattia.it/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.zagomattia.it/#person",
+      "name": "Mattia Zago",
+      "alternateName": "jiraky",
+      "url": "https://www.zagomattia.it/",
+      "image": "https://www.zagomattia.it/assets/img/mattiazago.jpg",
+      "jobTitle": "Cybersecurity Engineer",
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Cybersecurity Specialist",
+        "occupationLocation": {
+          "@type": "City",
+          "name": "Verona"
+        },
+        "skills": [
+          "Cyber defense",
+          "Digital identity",
+          "Cybersecurity",
+          "Artificial intelligence"
+        ]
+      },
+      "description": "Cybersecurity engineer based in Verona, coordinating cyber defense activities at Oniverse. His professional focus is digital identity, cybersecurity and artificial intelligence; he holds a Ph.D. in Computer Science from the University of Murcia.",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Oniverse"
+      },
+      "knowsAbout": [
+        "Cybersecurity",
+        "Cyber defense",
+        "Incident Response",
+        "Digital identity",
+        "Identity and access management",
+        "Artificial intelligence",
+        "Machine learning",
+        "Network threat detection",
+        "Automotive security",
+        "Social bot detection",
+        "Continuous authentication",
+        "Open research datasets"
+      ],
+      "knowsLanguage": [
+        "Italian",
+        "English",
+        "Spanish"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Murcia"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Verona"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/mattia.zago",
+        "https://www.linkedin.com/in/mattiazago/",
+        "https://orcid.org/0000-0001-5267-2392",
+        "https://scholar.google.it/citations?user=duHy5tYAAAAJ",
+        "https://www.researchgate.net/profile/Mattia_Zago"
+      ]
+    }
   ]
 }
   </script>
