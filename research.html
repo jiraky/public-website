@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research and PhD Thesis | Mattia Zago</title>
+<link rel="icon" href="assets/img/logo_social_square.jpg">
+<meta property="og:image" content="https://www.zagomattia.it/assets/img/logo_social_square.jpg">
+<link rel="alternate" type="text/markdown" href="site.md" title="Markdown version">
+<meta name="description" content="Mattia Zago’s Ph.D. thesis, research areas and publications.">
+<link rel="canonical" href="https://www.zagomattia.it/research.html">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<header class="side">
+  <div class="profile">
+    <a href="index.html"><img class="avatar" src="assets/img/mattiazago.jpg" alt="Portrait of Mattia Zago"><span class="name">Mattia Zago</span></a>
+    <p class="role">Cybersecurity Engineer</p>
+    <p class="role">Ph.D. in Cyber Security &amp; Artificial Intelligence</p>
+  </div>
+  <button class="toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
+  <nav aria-label="Main"><ul class="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="research.html" aria-current="page">Research and PhD Thesis</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li><a href="https://www.linkedin.com/in/mattiazago">LinkedIn</a></li>
+  </ul></nav>
+</header>
+<div class="page">
+<main>
+<div class="band"><canvas aria-hidden="true"></canvas><div class="wrap"><h1>Research and PhD Thesis</h1></div></div><section class="section"><div class="wrap">
+<h2>Research areas</h2><div class="grid"><div><h4>Botnet and DGA detection</h4><p>Machine learning and natural language processing on algorithmically generated domain names, including detection at the network edge.</p></div><div><h4>Network threat detection</h4><p>Machine learning to analyse, detect and react to cyber threats in 5G, SDN and NFV environments.</p></div><div><h4>Automotive security</h4><p>Anomaly detection on Controller Area Network traffic and reverse engineering of CAN data.</p></div><div><h4>Social bot detection</h4><p>Identifying political social bots on Twitter, with the 2019 Spanish general election as a use case.</p></div><div><h4>Continuous authentication</h4><p>Recognising users from their behaviour, using Internet of Things devices and computer activity.</p></div><div><h4>Open research datasets</h4><p>Co-authored public datasets on domain names, CAN traffic, social bots and user behaviour.</p></div></div>
+</div></section><section class="section alt" id="phd"><div class="wrap">
+<h2>Ph.D. thesis</h2><h3>Enhancing DGA-based botnet detection beyond 5G with on-edge machine learning</h3>
+<p class="meta">Ph.D. thesis, University of Murcia, 2021. Supervised by Manuel Gil Pérez and Gregorio Martínez Pérez.</p>
+
+
+  <h4>The problem</h4>
+  <p>Infected devices in a botnet must reach a command and control server to receive instructions. Blocklists can stop fixed addresses, so malware uses domain generation algorithms (DGAs) to produce large numbers of pseudo-random domain names. The attacker only needs to register one of them.</p>
+  <p>The thesis analyses these generated names to catch a newly infected device at its first attempts to make contact, with methods that respect users’ privacy. It uses natural language processing to find the patterns in the names and deploys detection at the edge of the network.</p>
+
+
+
+  <h4>Three contributions</h4>
+  <h4>A survey of machine learning approaches</h4>
+  <p>A review of supervised and unsupervised methods, their features, use cases and experiments, which set out the open research challenges.</p>
+  <h4>UMUDGA, a public dataset</h4>
+  <p>A comparison of existing data sources, and a new dataset with more than 30 million domain names from 50 malware classes. The analysis suggests that machine learning can identify the malware variant from the names it generates.</p>
+  <p><a href="https://github.com/Cyberdefence-Lab-Murcia/UMUDGA">UMUDGA source code on GitHub</a></p>
+  <h4>Detection as a service at the edge</h4>
+  <p>A virtualised proof of concept where botnet detection runs as a security service on edge nodes. Each domain receives a shared, pre-trained model, can improve it with local data, and may contribute data or partial models back. The experiments indicate that detection at the edge is achievable, and plausibly on user devices in the future.</p>
+
+
+
+  <h4>How datasets were compared</h4>
+  <ul >
+    <li>Whether the data is synthetic, and whether it covers a wide range of malware families.</li>
+    <li>Whether each class is representative and balanced.</li>
+    <li>Whether it is public, documented, extensible and verifiable.</li>
+    <li>Whether it avoids harming privacy.</li>
+    <li>Whether it is clean, consistently formatted and well labelled.</li>
+  </ul>
+
+
+
+  <h4>Open question</h4>
+  <p>Can we share anonymous and trustworthy profiles of generated domains, so that organizations can build detection models together without harming users’ privacy?</p>
+
+
+<p><a href="https://data.mendeley.com/datasets/y8ph45msv8">UMUDGA dataset on Mendeley Data</a></p><p><a href="papers/UniMurcia-PhDThesis-Zago2021-Enhancing_DGA-Based_Botnet_Detection_Beyond.pdf">Read the full thesis (PDF)</a></p><p><a href="https://hdl.handle.net/10201/111664">Official record in the University of Murcia repository</a></p>
+</div></section><section class="section" id="papers"><div class="wrap">
+<h2>Latest papers</h2>
+<div data-publications="research"><p>Loading…</p></div>
+<noscript><p><a href="papers/bibliography.bib">Open the bibliography file</a></p></noscript>
+<p class="year"><a class="btn" href="publications.html">Full bibliography</a></p>
+<h2 class="year">Datasets and code</h2>
+<div data-publications="datasets"><p>Loading…</p></div>
+<noscript><p><a href="papers/bibliography.bib">Open the bibliography file</a></p></noscript>
+</div></section>
+</main>
+<footer>© 2026 Mattia Zago · <a href="privacy-policy.html">Privacy Policy</a></footer>
+</div>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/publications.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Mattia Zago
+
+> Cybersecurity engineer based in Verona, Italy. Ph.D. in Cyber Security & Artificial Intelligence (University of Murcia, 2021). Focus: digital identity, cybersecurity and artificial intelligence.
+
+This is the personal website of Mattia Zago. The files below are plain text and hold the same information as the HTML pages.
+
+## Content
+
+- [Profile and research](https://www.zagomattia.it/site.md): about, education, certifications, research areas, Ph.D. thesis and privacy
+- [Publications](https://www.zagomattia.it/papers/bibliography.bib): complete and current list in BibTeX
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/mattiazago)
