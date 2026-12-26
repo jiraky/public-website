@@ -1,22 +1,22 @@
 # Mattia Zago
 
-**Cybersecurity Engineer** · Ph.D. in Cyber Security & Artificial Intelligence · Verona, Italy
+**Cyber Security Engineer** · Ph.D. in Computer Science, specializing in Cyber Security and Artificial Intelligence · Verona, Italy
 
 Website: <https://www.zagomattia.it> · [LinkedIn](https://www.linkedin.com/in/mattiazago)
 
 ## About
 
-I’m a cybersecurity engineer based in Verona, where I coordinate cyber defense activities at Oniverse. My focus is digital identity, cybersecurity and artificial intelligence, and making them work together in day-to-day operations.
+I’m a Cyber Security Engineer based in Verona, where I coordinate cyber defense activities at Oniverse. My focus is digital identity, cybersecurity and artificial intelligence, and making them work together in day-to-day operations.
 
 I hold a Ph.D. from the University of Murcia. My research applied machine learning to security problems: detecting botnets and network intrusions, identifying social bots, and recognising users from their behaviour.
 
-Before my current role I spent more than five years in technical consulting, as an IT consultant, data scientist, cybersecurity engineer and architect.
+Before my current role I spent more than five years in technical consulting, as an IT consultant, data scientist, cyber security engineer and architect.
 
 I also care about what engineers give back to their community. From 2022 to 2026 I served on the Council of the Ordine degli Ingegneri di Verona, as delegate for Digital Transition and Cybersecurity, and I write for its journal.
 
 ## Education
 
-- Ph.D. in Computer Science, University of Murcia, 2016–2021
+- Ph.D. in Computer Science, specializing in Cyber Security and Artificial Intelligence, University of Murcia, 2016–2021
 - M.Sc. in Computer Science and Engineering, University of Verona, 2012–2015
 - B.Sc. in Bioinformatics, University of Verona, 2009–2012
 

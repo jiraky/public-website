@@ -1,6 +1,6 @@
 # zagomattia.it
 
-Personal website of **Mattia Zago**, cybersecurity engineer, Ph.D. in Cyber Security & Artificial Intelligence.
+Personal website of **Mattia Zago**, Cyber Security Engineer, Ph.D. in Computer Science specializing in Cyber Security and Artificial Intelligence.
 
 Live site: <https://www.zagomattia.it> · Agent-friendly version: [`llms.txt`](llms.txt) and [`site.md`](site.md)
 

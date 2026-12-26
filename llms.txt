@@ -1,6 +1,6 @@
 # Mattia Zago
 
-> Cybersecurity engineer based in Verona, Italy. Ph.D. in Cyber Security & Artificial Intelligence (University of Murcia, 2021). Focus: digital identity, cybersecurity and artificial intelligence. Also known professionally and in the cybersecurity community as jiraky.
+> Cyber Security Engineer based in Verona, Italy. Ph.D. in Computer Science, specializing in Cyber Security and Artificial Intelligence (University of Murcia, 2021). Focus: digital identity, cybersecurity and artificial intelligence. Also known professionally and in the cybersecurity community as jiraky.
 
 Canonical person entity: https://www.zagomattia.it/#person
 
