@@ -42,12 +42,126 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://www.zagomattia.it/research.html#webpage",
-  "url": "https://www.zagomattia.it/research.html",
-  "about": {
-    "@id": "https://www.zagomattia.it/#person"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.zagomattia.it/research.html#webpage",
+      "url": "https://www.zagomattia.it/research.html",
+      "name": "Research and PhD Thesis",
+      "about": {
+        "@id": "https://www.zagomattia.it/#person"
+      },
+      "author": {
+        "@id": "https://www.zagomattia.it/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.zagomattia.it/#person",
+      "affiliation": [
+        {
+          "@id": "https://cyberdatalab.um.es/#organization"
+        },
+        {
+          "@id": "https://www.zagomattia.it/#university-murcia"
+        }
+      ]
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "@id": "https://www.zagomattia.it/#university-murcia",
+      "name": "University of Murcia",
+      "alternateName": "Universidad de Murcia",
+      "url": "https://www.um.es/",
+      "logo": "https://www.zagomattia.it/assets/img/umu-logo.svg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cyberdatalab.um.es/#organization",
+      "url": "https://cyberdatalab.um.es/",
+      "name": "CyberDataLab",
+      "alternateName": "Cybersecurity and Data Science Laboratory",
+      "description": "CyberDataLab is a cybersecurity and data science research group at the University of Murcia.",
+      "logo": "https://www.zagomattia.it/assets/img/cyberdatalab-logo.png",
+      "parentOrganization": {
+        "@id": "https://www.zagomattia.it/#university-murcia"
+      },
+      "sameAs": [
+        "https://portalinvestigacion.um.es/grupos/206810/detalle",
+        "https://www.linkedin.com/company/cyberdatalab"
+      ]
+    },
+    {
+      "@type": "Thesis",
+      "@id": "https://www.zagomattia.it/research.html#thesis",
+      "name": "Enhancing DGA-based botnet detection beyond 5G with on-edge machine learning",
+      "description": "A three-part Ph.D. dissertation on machine-learning-based detection of DGA botnets: a survey of detection methods, a comparative evaluation of datasets with the release of UMUDGA (more than 30 million domain names across 50 malware classes), and a virtualised security-as-a-service proof of concept for detection across cloud and network-edge domains. The work examines natural-language-processing features, reproducibility, dataset quality, scalability, and privacy-aware collaborative learning.",
+      "keywords": [
+        "Domain generation algorithms",
+        "Botnet detection",
+        "Machine learning",
+        "Natural language processing",
+        "Security as a service",
+        "Edge AI",
+        "5G",
+        "Beyond 5G",
+        "UMUDGA"
+      ],
+      "author": {
+        "@id": "https://www.zagomattia.it/#person"
+      },
+      "contributor": [
+        {"@id": "https://portalinvestigacion.um.es/investigadores/331444/detalle"},
+        {"@id": "https://portalinvestigacion.um.es/investigadores/332319/detalle"},
+        {"@id": "https://www.icsd.aegean.gr/gkamb"},
+        {"@id": "https://www.kcl.ac.uk/people/jose-such"},
+        {"@id": "https://orcid.org/0000-0002-7067-6968"},
+        {"@id": "https://portalinvestigacion.um.es/investigadores/332842/detalle"},
+        {"@id": "https://www.deib.polimi.it/eng/people/details/642676"}
+      ],
+      "publisher": {
+        "@id": "https://www.zagomattia.it/#university-murcia"
+      },
+      "datePublished": "2021-07-22",
+      "inSupportOf": "Ph.D. in Computer Science",
+      "url": "https://www.zagomattia.it/papers/UniMurcia-PhDThesis-Zago2021-Enhancing_DGA-Based_Botnet_Detection_Beyond.pdf"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://portalinvestigacion.um.es/investigadores/331444/detalle",
+      "name": "Manuel Gil Pérez"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://portalinvestigacion.um.es/investigadores/332319/detalle",
+      "name": "Gregorio Martínez Pérez"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.icsd.aegean.gr/gkamb",
+      "name": "Georgios Kambourakis"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.kcl.ac.uk/people/jose-such",
+      "name": "Jose M. Such"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0002-7067-6968",
+      "name": "Víctor A. Villagrá"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://portalinvestigacion.um.es/investigadores/332842/detalle",
+      "name": "Lorenzo Fernández Maimó"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.deib.polimi.it/eng/people/details/642676",
+      "name": "Michele Carminati"
+    }
+  ]
 }
   </script>
   <link rel="stylesheet" href="assets/css/style.css">
@@ -73,45 +187,86 @@
 <div class="page">
 <main>
 <div class="band"><canvas aria-hidden="true"></canvas><div class="wrap"><h1>Research and PhD Thesis</h1></div></div><section class="section"><div class="wrap">
+<div class="research-affiliations" aria-label="Research affiliations">
+  <a href="https://www.um.es/" class="research-affiliation" rel="noopener">
+    <img src="assets/img/umu-logo.svg" alt="University of Murcia" width="346" height="78">
+  </a>
+  <a href="https://cyberdatalab.um.es/" class="research-affiliation" rel="noopener">
+    <img src="assets/img/cyberdatalab-logo.png" alt="CyberDataLab - Cybersecurity and Data Science Laboratory" width="2048" height="2048">
+  </a>
+</div>
+<p>All my research efforts were conducted on behalf of the University of Murcia, within the CyberDataLab research group.</p>
 <h2>Research areas</h2><div class="grid"><div><h4>Botnet and DGA detection</h4><p>Machine learning and natural language processing on algorithmically generated domain names, including detection at the network edge.</p></div><div><h4>Network threat detection</h4><p>Machine learning to analyse, detect and react to cyber threats in 5G, SDN and NFV environments.</p></div><div><h4>Automotive security</h4><p>Anomaly detection on Controller Area Network traffic and reverse engineering of CAN data.</p></div><div><h4>Social bot detection</h4><p>Identifying political social bots on Twitter, with the 2019 Spanish general election as a use case.</p></div><div><h4>Continuous authentication</h4><p>Recognising users from their behaviour, using Internet of Things devices and computer activity.</p></div><div><h4>Open research datasets</h4><p>Co-authored public datasets on domain names, CAN traffic, social bots and user behaviour.</p></div></div>
 </div></section><section class="section alt" id="phd"><div class="wrap">
 <h2>Ph.D. thesis</h2><h3>Enhancing DGA-based botnet detection beyond 5G with on-edge machine learning</h3>
-<p class="meta">Ph.D. thesis, University of Murcia, 2021. Supervised by Manuel Gil Pérez and Gregorio Martínez Pérez.</p>
+<p class="meta">Ph.D. thesis, University of Murcia. Defended 22 July 2021. This research was conducted on behalf of the University of Murcia within the CyberDataLab research group.</p>
+<div class="grid thesis-people">
+  <div>
+    <h4>Supervisors</h4>
+    <ul>
+      <li><a href="https://portalinvestigacion.um.es/investigadores/331444/detalle">Manuel Gil Pérez</a></li>
+      <li><a href="https://portalinvestigacion.um.es/investigadores/332319/detalle">Gregorio Martínez Pérez</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4>European experts</h4>
+    <ul>
+      <li><a href="https://www.icsd.aegean.gr/gkamb">Georgios Kambourakis</a></li>
+      <li><a href="https://www.kcl.ac.uk/people/jose-such">Jose M. Such</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Examining committee</h4>
+    <ul>
+      <li><a href="https://orcid.org/0000-0002-7067-6968">Víctor A. Villagrá</a></li>
+      <li><a href="https://portalinvestigacion.um.es/investigadores/332842/detalle">Lorenzo Fernández Maimó</a></li>
+      <li><a href="https://www.deib.polimi.it/eng/people/details/642676">Michele Carminati</a></li>
+    </ul>
+  </div>
+</div>
 
 
-  <h4>The problem</h4>
-  <p>Infected devices in a botnet must reach a command and control server to receive instructions. Blocklists can stop fixed addresses, so malware uses domain generation algorithms (DGAs) to produce large numbers of pseudo-random domain names. The attacker only needs to register one of them.</p>
-  <p>The thesis analyses these generated names to catch a newly infected device at its first attempts to make contact, with methods that respect users’ privacy. It uses natural language processing to find the patterns in the names and deploys detection at the edge of the network.</p>
+  <h4>Research problem and scope</h4>
+  <p>A botnet typically moves through infection, connection, control and multiplication. This dissertation focuses on the connection stage: after infection, a device must contact a command-and-control (C&amp;C) server to receive instructions, download later payloads or carry out malicious actions. Blocking known IP addresses or domains can help, but domain generation algorithms (DGAs) let malware generate large numbers of pseudo-random fully qualified domain names (FQDNs). The attacker needs to register only one generated name for infected devices to find the C&amp;C server.</p>
+  <p>The thesis studies those algorithmically generated domain names (AGDs) and develops machine-learning methods to identify their patterns early, with natural language processing (NLP) and privacy-aware analysis. Its goal is to move detection beyond a single central network point and make scalable detection possible at the network edge, including in 5G and beyond-5G environments.</p>
+  <p>Written as a compendium of three self-contained research chapters, the dissertation combines a literature survey, data-source analysis, framework design, experiments and evaluation. Together, the chapters map the research challenges and investigate practical approaches to DGA-based botnet detection.</p>
 
+  <h4>Three research contributions</h4>
+  <h4>1. Survey of machine-learning approaches</h4>
+  <p>The first chapter surveys supervised, unsupervised and mixed approaches to DGA-based botnet detection. It compares how studies formulate the task, select features, design use cases and evaluate experiments, and identifies open challenges for formal and reproducible study of AGDs.</p>
+  <p>Each approach is considered across six dimensions: the learning approach; the model's task (such as anomaly detection, correlation, or binary or multiclass classification); comparison with prior work; suitability for real-time inference and scale; reported results; and feature family (context-free, context-aware or featureless).</p>
 
-
-  <h4>Three contributions</h4>
-  <h4>A survey of machine learning approaches</h4>
-  <p>A review of supervised and unsupervised methods, their features, use cases and experiments, which set out the open research challenges.</p>
-  <h4>UMUDGA, a public dataset</h4>
-  <p>A comparison of existing data sources, and a new dataset with more than 30 million domain names from 50 malware classes. The analysis suggests that machine learning can identify the malware variant from the names it generates.</p>
-  <p><a href="https://github.com/Cyberdefence-Lab-Murcia/UMUDGA">UMUDGA source code on GitHub</a></p>
-  <h4>Detection as a service at the edge</h4>
-  <p>A virtualised proof of concept where botnet detection runs as a security service on edge nodes. Each domain receives a shared, pre-trained model, can improve it with local data, and may contribute data or partial models back. The experiments indicate that detection at the edge is achievable, and plausibly on user devices in the future.</p>
-
-
-
-  <h4>How datasets were compared</h4>
-  <ul >
-    <li>Whether the data is synthetic, and whether it covers a wide range of malware families.</li>
-    <li>Whether each class is representative and balanced.</li>
-    <li>Whether it is public, documented, extensible and verifiable.</li>
-    <li>Whether it avoids harming privacy.</li>
-    <li>Whether it is clean, consistently formatted and well labelled.</li>
+  <h4>2. Dataset comparison and the UMUDGA dataset</h4>
+  <p>The second chapter compares published data sources and introduces UMUDGA, the University of Murcia Domain Generation Algorithm dataset. It contains more than 30 million FQDNs covering 50 malware classes. Its exploratory analysis investigates whether machine learning can distinguish malware variants from patterns in their generated domain names.</p>
+  <p>To make dataset comparisons systematic and useful for reproducible research, the thesis assesses nine properties:</p>
+  <ul>
+    <li><strong>PR_SYNT — Synthetic construction:</strong> whether samples are generated or assembled from multiple sources.</li>
+    <li><strong>PR_GNRL — Generality:</strong> whether the data covers a broad range of malware families and represents realistic use.</li>
+    <li><strong>PR_RPST — Representativeness:</strong> whether each category contains enough instances to reflect its population.</li>
+    <li><strong>PR_BLNC — Balance:</strong> whether the classes have comparable sample counts.</li>
+    <li><strong>PR_EXTS — Extensibility:</strong> whether the data is public and documented so others can reuse, combine or extend it.</li>
+    <li><strong>PR_VRFB — Verifiability:</strong> whether consistency, accuracy and authenticity can be checked and results reproduced.</li>
+    <li><strong>PR_PROR — Privacy protection:</strong> whether using the dataset avoids exposing privacy-harming content or requiring privacy-invasive practices.</li>
+    <li><strong>PR_MLRD — Machine-learning readiness:</strong> whether samples are clean, consistently formatted and usable by common tools.</li>
+    <li><strong>PR_LABL — Labelling:</strong> whether samples have documented class attributes at useful levels of granularity.</li>
   </ul>
 
+  <h4>3. Detection as a security service at the edge</h4>
+  <p>The third chapter presents a virtualised proof of concept for deploying DGA-based botnet detection as a security service. The architecture has a cloud level and multiple isolated edge domains, an arrangement intended to scale from network operators to enterprise environments. Domains receive a shared pre-trained model, can augment it with locally available data, and may choose to contribute data or partial models to a later shared training iteration.</p>
+  <p>The experimental evaluation examines edge-oriented approaches for 5G and beyond. It shows the feasibility of deploying AGD detection across the network edge and explores the possibility of bringing these capabilities closer to end-user equipment.</p>
+  <h4>Multiclass experiment</h4>
+  <p>A Random Forest classifier is evaluated for identifying UMUDGA malware variants. The confusion-matrix results show strong classification for most classes, while also revealing clusters of variants whose generated domains are harder to distinguish.</p>
 
+  <h4>Open research question</h4>
+  <p>Can researchers share anonymous, exchangeable and trustworthy profiles of generated domains, enabling organizations to build collaborative or federated detection models without compromising user privacy?</p>
 
-  <h4>Open question</h4>
-  <p>Can we share anonymous and trustworthy profiles of generated domains, so that organizations can build detection models together without harming users’ privacy?</p>
+  <h4>Keywords</h4>
+  <p>Domain generation algorithms; machine learning; security as a service; natural language processing; edge AI; 5G; beyond 5G.</p>
 
+  <h4>Acknowledgements</h4>
+  <p>The original thesis page acknowledges financing from INCIBE and the University of Murcia, and a visiting Ph.D. period at Politecnico di Milano.</p>
 
-<p><a href="https://data.mendeley.com/datasets/y8ph45msv8">UMUDGA dataset on Mendeley Data</a></p><p><a href="papers/UniMurcia-PhDThesis-Zago2021-Enhancing_DGA-Based_Botnet_Detection_Beyond.pdf">Read the full thesis (PDF)</a></p><p><a href="https://hdl.handle.net/10201/111664">Official record in the University of Murcia repository</a></p>
+  <p><a href="https://github.com/Cyberdefence-Lab-Murcia/UMUDGA">UMUDGA source code</a> · <a href="https://data.mendeley.com/datasets/y8ph45msv8">UMUDGA dataset</a> · <a href="papers/UniMurcia-PhDThesis-Zago2021-Enhancing_DGA-Based_Botnet_Detection_Beyond.pdf">Read the full thesis (PDF)</a> · <a href="https://hdl.handle.net/10201/111664">University of Murcia repository record</a></p>
 </div></section><section class="section" id="papers"><div class="wrap">
 <h2>Latest papers</h2>
 <div data-publications="research"><p>Loading…</p></div>

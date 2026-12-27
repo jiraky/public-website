@@ -44,7 +44,14 @@ p{margin-bottom:1.1rem}
 ul{padding-left:1.25rem;margin-bottom:1.1rem}
 ul.list-unstyled{list-style:none;padding:0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 2.5rem}
+.research-affiliations{display:flex;align-items:center;gap:2.5rem;margin-bottom:1.5rem}
+.research-affiliation{display:flex;align-items:center;min-height:78px}
+.research-affiliation img{display:block;width:auto;height:78px;object-fit:contain}
+.research-affiliation:last-child img{height:78px}
 .pub{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.thesis-people{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1.5rem;margin:1.5rem 0 2rem}
+.thesis-people h4{margin-top:0}
+.thesis-people ul{margin-bottom:0}
 .pub h4{margin:0 0 .3rem}
 .pub p{margin:0}
 .links a{margin-right:1.2em}
@@ -72,5 +79,9 @@ footer{padding:1.5rem;text-align:center;font-size:.85rem;background:rgba(7,10,28
 .section{padding:3rem 0}
 .band{height:170px}
 .grid{grid-template-columns:1fr}
+.thesis-people{grid-template-columns:repeat(3,minmax(0,1fr))}
+.research-affiliations{gap:1.25rem}
+.research-affiliation img{height:58px}
+.research-affiliation:last-child img{height:58px}
 .wrap{padding:0 1.5rem}
 }

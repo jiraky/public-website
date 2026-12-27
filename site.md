@@ -17,7 +17,7 @@ I also care about what engineers give back to their community. From 2022 to 2026
 ## Education
 
 - Ph.D. in Computer Science, specializing in Cyber Security and Artificial Intelligence, University of Murcia, 2016–2021
-- M.Sc. in Computer Science and Engineering, University of Verona, 2012–2015
+- M.Sc. in Computer Science and Engineering, specializing in Cyber Security and Software Engineering, University of Verona, 2012–2015
 - B.Sc. in Bioinformatics, University of Verona, 2009–2012
 
 ## Certifications
