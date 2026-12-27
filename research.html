@@ -227,17 +227,18 @@
 
 
   <h4>Research problem and scope</h4>
-  <p>A botnet typically moves through infection, connection, control and multiplication. This dissertation focuses on the connection stage: after infection, a device must contact a command-and-control (C&amp;C) server to receive instructions, download later payloads or carry out malicious actions. Blocking known IP addresses or domains can help, but domain generation algorithms (DGAs) let malware generate large numbers of pseudo-random fully qualified domain names (FQDNs). The attacker needs to register only one generated name for infected devices to find the C&amp;C server.</p>
+  <p>A botnet typically moves through infection, connection, control and multiplication. This dissertation focuses on the connection stage: after infection, a device must contact a command-and-control (C&amp;C) server to receive instructions, download second-stage payloads or carry out malicious actions. Botnets such as Mirai, Roboto and Kraken illustrate the ongoing threat. Defenders have used IP blacklisting and domain sinkholing, but domain generation algorithms (DGAs) let malware create large numbers of pseudo-random fully qualified domain names (FQDNs). An attacker needs to register only one generated name for infected devices to find the C&amp;C server.</p>
   <p>The thesis studies those algorithmically generated domain names (AGDs) and develops machine-learning methods to identify their patterns early, with natural language processing (NLP) and privacy-aware analysis. Its goal is to move detection beyond a single central network point and make scalable detection possible at the network edge, including in 5G and beyond-5G environments.</p>
+  <p>The work has two connected objectives: to characterise DGA-based botnet detection through a survey of prior research, data sources and machine-learning approaches; and to advance practical, scalable detection by developing methods and technologies for analysing AGD patterns and deploying detection at the network edge.</p>
   <p>Written as a compendium of three self-contained research chapters, the dissertation combines a literature survey, data-source analysis, framework design, experiments and evaluation. Together, the chapters map the research challenges and investigate practical approaches to DGA-based botnet detection.</p>
 
   <h4>Three research contributions</h4>
   <h4>1. Survey of machine-learning approaches</h4>
-  <p>The first chapter surveys supervised, unsupervised and mixed approaches to DGA-based botnet detection. It compares how studies formulate the task, select features, design use cases and evaluate experiments, and identifies open challenges for formal and reproducible study of AGDs.</p>
+  <p>The first chapter surveys the most significant published work from the preceding decade, covering supervised, unsupervised and mixed approaches to DGA-based botnet detection. It compares how studies formulate the task, select features, design use cases and evaluate experiments, and identifies open challenges for formal and reproducible study of AGDs.</p>
   <p>Each approach is considered across six dimensions: the learning approach; the model's task (such as anomaly detection, correlation, or binary or multiclass classification); comparison with prior work; suitability for real-time inference and scale; reported results; and feature family (context-free, context-aware or featureless).</p>
 
   <h4>2. Dataset comparison and the UMUDGA dataset</h4>
-  <p>The second chapter compares published data sources and introduces UMUDGA, the University of Murcia Domain Generation Algorithm dataset. It contains more than 30 million FQDNs covering 50 malware classes. Its exploratory analysis investigates whether machine learning can distinguish malware variants from patterns in their generated domain names.</p>
+  <p>The second chapter compares published data sources and introduces UMUDGA, the University of Murcia Domain Generation Algorithm dataset. It contains more than 30 million FQDNs covering 50 malware classes. The dissertation presents it as a comprehensive, balanced and up-to-date collection at the time of publication. Its exploratory analysis investigates whether machine learning can distinguish malware variants from patterns in their generated domain names.</p>
   <p>To make dataset comparisons systematic and useful for reproducible research, the thesis assesses nine properties:</p>
   <ul>
     <li><strong>PR_SYNT — Synthetic construction:</strong> whether samples are generated or assembled from multiple sources.</li>
@@ -264,7 +265,7 @@
   <p>Domain generation algorithms; machine learning; security as a service; natural language processing; edge AI; 5G; beyond 5G.</p>
 
   <h4>Acknowledgements</h4>
-  <p>The original thesis page acknowledges financing from INCIBE and the University of Murcia, and a visiting Ph.D. period at Politecnico di Milano.</p>
+  <p>The research was funded by INCIBE and the University of Murcia. It also included a visiting Ph.D. period at Politecnico di Milano.</p>
 
   <p><a href="https://github.com/Cyberdefence-Lab-Murcia/UMUDGA">UMUDGA source code</a> · <a href="https://data.mendeley.com/datasets/y8ph45msv8">UMUDGA dataset</a> · <a href="papers/UniMurcia-PhDThesis-Zago2021-Enhancing_DGA-Based_Botnet_Detection_Beyond.pdf">Read the full thesis (PDF)</a> · <a href="https://hdl.handle.net/10201/111664">University of Murcia repository record</a></p>
 </div></section><section class="section" id="papers"><div class="wrap">
